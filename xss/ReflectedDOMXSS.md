@@ -4,7 +4,7 @@ o payload na URL é \"-alert(1)}// (URL-encodado: %5C%22-alert(1)}//). ⁠
 
 Payload na URL (campo de busca):
 
-\"-alert(1)}//
+\\"-alert(1)}//
 
 O que acontece passo a passo:
 
